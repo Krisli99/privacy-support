@@ -28,7 +28,7 @@
   <nav><a href="#zh">中文</a><a href="#en">English</a><a href="support.html">技术支持 / Support</a></nav>
   <div class="card">
     <h1>ACL 练友 隐私政策 / ACL Buddy Privacy Policy</h1>
-    <p class="meta">生效日期 / Effective date：2026-12-10</p>
+    <p class="meta">生效日期 / Effective date：2026-12-21</p>
     <p class="meta">开发者 / Developer：李泽桐 / Zetong Li（个人开发者 / Individual Developer）</p>
     <p class="meta">联系方式 / Contact：<a href="mailto:1365823986@qq.com">1365823986@qq.com</a></p>
   </div>
@@ -43,9 +43,10 @@
     <table>
       <thead><tr><th>权限</th><th>用途</th><th>什么时候请求</th></tr></thead>
       <tbody>
-        <tr><td>运动传感器（陀螺仪/加速度计）</td><td>用手机测量膝关节屈伸角度、做平衡测试</td><td>只在测角或平衡测试进行时读取；iOS 对这类读取不弹授权窗</td></tr>
+        <tr><td>运动传感器（陀螺仪/加速度计）</td><td>用手机测量膝关节屈伸角度、做平衡测试，以及单腿站立训练时的可选摆动参考</td><td>只在测角、平衡测试或单腿站立训练进行时读取；iOS 对这类读取不弹授权窗</td></tr>
+        <tr><td>相机</td><td>拍摄膝盖对比照片，照片只保存在本机，不会上传</td><td>你打开拍照页并点击使用相机时</td></tr>
         <tr><td>通知</td><td>训练提醒、复查提醒</td><td>你开启提醒时</td></tr>
-        <tr><td>Apple 健康（读取）</td><td>读取近 30 天的步数、心率与锻炼分钟（含 Apple Watch 记录），在本机趋势页与训练量对照展示</td><td>你开启 Apple 健康同步且系统需要询问时</td></tr>
+        <tr><td>Apple 健康（读取）</td><td>读取近 90 天的步数、心率、锻炼分钟、体能训练（含 Apple Watch 记录），以及 iPhone 自动记录的步行不对称性、双支撑时间、步长与步行速度，在本机趋势页与训练量对照展示，并写进本机复诊摘要</td><td>你开启 Apple 健康同步且系统需要询问时</td></tr>
         <tr><td>Apple 健康（写入）</td><td>将主动康复训练时长写入 Apple 健康与健身记录，时长不含冰敷或组间休息</td><td>你开启 Apple 健康同步且系统需要询问时</td></tr>
       </tbody>
     </table>
@@ -84,9 +85,10 @@
     <table>
       <thead><tr><th>Permission</th><th>Purpose</th><th>When requested</th></tr></thead>
       <tbody>
-        <tr><td>Motion sensors</td><td>Measure knee flexion/extension angle and run balance tests</td><td>Read only during measurement or balance tests</td></tr>
+        <tr><td>Motion sensors</td><td>Measure knee flexion/extension angle, run balance tests, and provide optional on-body sway feedback during single-leg balance training</td><td>Read only during measurement, balance tests, or single-leg balance training</td></tr>
+        <tr><td>Camera</td><td>Take optional knee comparison photos stored strictly on this device and never uploaded</td><td>When you open the knee photo camera</td></tr>
         <tr><td>Notifications</td><td>Training and follow-up reminders</td><td>When you turn on reminders</td></tr>
-        <tr><td>Apple Health (read)</td><td>Read up to 30 days of steps, heart rate and exercise minutes (including Apple Watch) for on-device Trends</td><td>When you enable Apple Health sync</td></tr>
+        <tr><td>Apple Health (read)</td><td>Read up to 90 days of steps, heart rate, exercise minutes, workouts (including Apple Watch) and iPhone walking metrics for on-device Trends and visit summaries</td><td>When you enable Apple Health sync</td></tr>
         <tr><td>Apple Health (write)</td><td>Save active rehab workout duration (excluding icing and rest intervals)</td><td>When you enable Apple Health sync</td></tr>
       </tbody>
     </table>
