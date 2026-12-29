@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ACL练友（Android 版）隐私政策</title>
+  <style>
+    :root { --bg: #fcf5eb; --card: #ffffff; --text: #2e2a26; --muted: #5f5a55; --accent: #b2552f; --border: rgba(178,85,47,.14); }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Helvetica Neue", sans-serif; line-height: 1.75; }
+    main { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+    .card { background: var(--card); border-radius: 18px; padding: 28px 24px; box-shadow: 0 10px 30px rgba(178,85,47,.08); border: 1px solid var(--border); margin-bottom: 20px; }
+    h1 { font-size: 24px; margin: 0 0 10px; color: #b2552f; }
+    h2 { font-size: 18px; margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+    p, li { font-size: 15px; color: var(--text); }
+    .meta { color: var(--muted); font-size: 14px; margin: 4px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { background: rgba(178,85,47,.06); }
+    a { color: var(--accent); }
+    nav { margin-bottom: 18px; font-size: 14px; }
+    nav a { margin-right: 16px; text-decoration: none; font-weight: 600; }
+    @media (max-width: 640px) {
+      table, thead, tbody, th, td, tr { display: block; }
+      thead { display: none; }
+      td { border-top: none; }
+      tr { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 10px; overflow: hidden; }
+      td:first-child { background: rgba(178,85,47,.06); font-weight: 600; border-top: 1px solid var(--border); }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <nav><a href="support-android.html">技术支持</a></nav>
+  <div class="card">
+    <h1>ACL练友（Android 版）隐私政策</h1>
+    <p>生效日期：2026-12-29</p>
+    <p>开发者：李泽桐（个人开发者）</p>
+    <p>联系方式：<a href="mailto:1365823986@qq.com">1365823986@qq.com</a></p>
+    <p>适用应用：ACL练友（Android 版，包名：<code>com.kris.acl</code>）</p>
+    <h2>1. 我们如何收集与使用你的信息</h2>
+    <p><strong>我们不会通过本应用收集你的个人信息。</strong></p>
+    <p>ACL练友（Android 版）是一款<strong>纯单机离线</strong>记录工具，没有账号系统，没有自建服务器，<strong>不申请联网权限</strong>。你在应用中录入的手术日期与术式记录、阶段目标、训练记录、动作计时结果、角度与平衡测量结果、膝盖日记、腿部对比照片、复诊安排和设置，全部仅保存在你的手机本地应用私有目录中。我们无法访问、读取或上传这些记录。</p>
+    <h2>2. 第三方 SDK 清单</h2>
+    <p><strong>本应用未集成任何第三方商业、统计、分析、广告、推送、崩溃上报、社交分享或支付 SDK。</strong> 本应用不采集 IMEI、OAID、IMSI、MAC 地址、Android ID、应用列表、位置信息等设备或身份标识，不做任何跨应用追踪。</p>
+    <h2>3. 应用使用的 Android 权限与系统能力说明</h2>
+    <p>本应用遵循“最小必要、用前说明、拒绝平稳降级”原则。在你<strong>点击同意本隐私政策之前</strong>，本应用不会读取任何系统信息、不会申请任何运行时权限、不会初始化传感器或前台服务。</p>
+    <table><thead><tr><th>权限 / 系统能力</th><th>类型</th><th>触发时机与用途</th><th>拒绝后的表现</th></tr></thead><tbody>
+    <tr><td>应用内广播保护（<code>com.kris.acl.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>）</td><td>本应用自定义的签名级权限，由 Android 官方组件 AndroidX 自动加入</td><td>只用于防止其他应用调用本应用内部的广播，不弹窗、不涉及任何个人信息</td><td>—</td></tr>
+    <tr><td>通知（<code>POST_NOTIFICATIONS</code>，Android 13 及以上）</td><td>运行时权限</td><td>仅在你主动开启训练/测量/复诊提醒，或开启「后台播放训练提示音」时请求</td><td>不影响主功能；提醒只在打开应用时显示，锁屏报数照常但通知栏不显示控制条</td></tr>
+    <tr><td>前台服务和保持运行（<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> / <code>WAKE_LOCK</code>）</td><td>系统声明，不弹窗</td><td>只在训练时运行：你打开「后台播放训练提示音」后开始训练，或正在冰敷计时。用于切走、锁屏后接着计时、播放提示音和语音，通知里能暂停、继续、开始下一项；来电话时按系统的声音状态自动停住，不读取号码和通话内容。练完即停</td><td>关掉该开关：切走后训练先停住；冰敷计时不受影响，到点仍会提醒取下冰袋</td></tr>
+    <tr><td>相机（<code>CAMERA</code>）</td><td>运行时权限</td><td>仅在你点「拍照」拍腿部照片时请求，照片仅存本机应用私有目录，并清除 EXIF/GPS 等元数据</td><td>可改用系统照片选择器导入已有照片</td></tr>
+    <tr><td>开机后恢复提醒（<code>RECEIVE_BOOT_COMPLETED</code>）</td><td>系统声明，不弹窗</td><td>提醒默认关闭，只有你在「我的 → 提醒」里自己打开后才使用：手机重启后把你设好的提醒重新排上；全部关掉后，开机时不会启动本应用。不会自行打开界面，也不会在后台常驻</td><td>不开提醒就不工作</td></tr>
+    <tr><td>运动传感器（加速度计、陀螺仪、游戏旋转矢量）</td><td>无需弹窗</td><td>仅在你进入「手机测角」「平衡测试」或单腿站立训练时读取，数据仅在本机实时计算，只保存测量结果</td><td>机型无相关传感器或精度不足时，可手动录入数值</td></tr>
+    <tr><td>相册选图与备份文件读写</td><td>零权限（系统 Photo Picker / SAF）</td><td>通过 Android 系统照片选择器选图，通过系统存储访问框架导入或导出备份；<strong>不申请</strong> <code>READ_EXTERNAL_STORAGE</code> / <code>READ_MEDIA_IMAGES</code></td><td>—</td></tr>
+    </tbody></table>
+    <p>本应用<strong>不申请</strong>以下权限：网络访问（<code>INTERNET</code>）、网络状态（<code>ACCESS_NETWORK_STATE</code>）、定位、通讯录、电话状态、麦克风、蓝牙、日历、读取已安装应用列表、悬浮窗、精确闹钟。语音引导功能仅播放应用内预录音频，不使用麦克风、不录音、不进行语音识别。</p>
+    <h2>4. 你主动导出或分享的内容</h2>
+    <p>你可以用系统的保存和分享界面导出 <code>.aclbackup</code> 备份、给医生看的图片和打卡海报。导出文件的去向完全由你自行选择；离开本应用后，文件由你选择的存储位置或接收应用按其自身隐私政策处理。</p>
+    <h2>5. 收费与支付</h2>
+    <p>康复记录功能全部免费，无广告、无订阅、无试用期限制；只有三套系列主题要一次买断，不买不影响训练和记录。</p>
+    <p>想买时，App 会用手机浏览器打开第三方平台爱发电的商品页，在那里付款并拿到激活码，再回 App 填写。本应用自己不联网、不收款。付款信息和爱发电账号由爱发电按它的隐私政策处理；我们在爱发电后台能看到订单（如商品、金额、时间和你的爱发电昵称），只用于发码和售后。填过的激活码只存在你的手机里。</p>
+    <h2>6. 数据存储、保留与删除</h2>
+    <ul><li>本应用所有记录与照片均默认保存在你的手机本地私有存储目录中，未开启云端同步。</li><li>如你主动导出 <code>.aclbackup</code> 备份文件，可在你保存的位置自行管理或删除。</li><li>你随时可以在应用内 <strong>「我的 → 重置所有数据」</strong> 一键清除本机所有记录、照片和设置；存在应用里的本机备份会留着，可在「我的 → 本机备份」里逐份删除。直接卸载本应用会清除应用私有目录中的全部数据，包括本机备份。</li><li>你可以在 <strong>「我的 → 关于 → 隐私政策」</strong> 随时查看本政策全文，并撤回对本政策的同意；撤回后应用回到首次启动的同意页面。本政策全文内置在应用中，无需联网即可查看。</li><li>因本应用无账号体系，不适用“注销账号”流程。</li></ul>
+    <h2>7. 未成年人保护</h2>
+    <p>本应用面向前交叉韧带重建后需要记录训练的人，其中也包括青少年。<strong>未满 14 周岁的儿童，须在父母或其他监护人同意后使用本应用。</strong></p>
+    <ul><li>怎样同意：首次启动时，由监护人阅读本政策并点击「同意并继续」，或陪同儿童阅读后代为点击。本应用没有账号、不收集身份信息，因此不会也无法核验年龄或监护关系，请监护人亲自完成这一步。</li><li>怎样撤回：监护人可随时在「我的 → 关于 → 隐私政策」撤回同意（应用回到首次启动的同意页面），在「我的 → 重置所有数据」清除本机全部记录，或直接卸载本应用。</li><li>儿童的记录与其他用户完全一样，只保存在这台手机本地，我们不收集、不上传、不与任何人共享。</li><li>监护人如有疑问，可通过第 10 节的邮箱联系我们。</li></ul>
+    <h2>8. 工具定位说明</h2>
+    <p>ACL练友是个人日常训练记录与动作节奏计时辅助工具，不属于医疗服务或医疗器械，不代替专业医生或康复师的线下评估。</p>
+    <h2>9. 政策更新</h2>
+    <p>如本应用功能、权限范围或数据处理方式发生变化（例如未来版本引入联网或可选功能），我们会在本页面发布更新版本并注明新的生效日期，且在应用内再次弹窗请你确认。</p>
+    <h2>10. 联系我们</h2>
+    <p>如你对本隐私政策或本地数据处理有任何疑问、建议或投诉，请通过邮箱联系我们：<strong><a href="mailto:1365823986@qq.com">1365823986@qq.com</a></strong>。我们通常会在 3 个工作日内（最长不超过 15 个工作日）回复。</p>
+  </div>
+</main>
+</body>
+</html>
